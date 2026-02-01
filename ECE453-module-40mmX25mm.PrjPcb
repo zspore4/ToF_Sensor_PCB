@@ -185,6 +185,92 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=RQYGOVYD
 
+[Document9]
+DocumentPath=..\altium-parts-main\uw-madison-parts.PcbLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=LJDISJWT
+
+[Document10]
+DocumentPath=..\altium-parts-main\uw-madison-parts.SchLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=RQYGOVYD
+
+[GeneratedDocument1]
+DocumentPath=Output\Design Rule Check - module-40mmX25mm.html
+DItemRevisionGUID=
+
+[GeneratedDocument2]
+DocumentPath=Output\NC Drill\module-40mmX25mm.DRR
+DItemRevisionGUID=
+
+[GeneratedDocument3]
+DocumentPath=Output\Gerber\module-40mmX25mm.GBL
+DItemRevisionGUID=
+
+[GeneratedDocument4]
+DocumentPath=Output\Gerber\module-40mmX25mm.GBO
+DItemRevisionGUID=
+
+[GeneratedDocument5]
+DocumentPath=Output\Gerber\module-40mmX25mm.GBP
+DItemRevisionGUID=
+
+[GeneratedDocument6]
+DocumentPath=Output\Gerber\module-40mmX25mm.GBS
+DItemRevisionGUID=
+
+[GeneratedDocument7]
+DocumentPath=Output\Gerber\module-40mmX25mm.GM
+DItemRevisionGUID=
+
+[GeneratedDocument8]
+DocumentPath=Output\Gerber\module-40mmX25mm.GTL
+DItemRevisionGUID=
+
+[GeneratedDocument9]
+DocumentPath=Output\Gerber\module-40mmX25mm.GTO
+DItemRevisionGUID=
+
+[GeneratedDocument10]
+DocumentPath=Output\Gerber\module-40mmX25mm.GTP
+DItemRevisionGUID=
+
+[GeneratedDocument11]
+DocumentPath=Output\Gerber\module-40mmX25mm.GTS
+DItemRevisionGUID=
+
+[GeneratedDocument12]
+DocumentPath=Output\NC Drill\module-40mmX25mm.LDP
+DItemRevisionGUID=
+
+[GeneratedDocument13]
+DocumentPath=Output\NC Drill\module-40mmX25mm.TXT
+DItemRevisionGUID=
+
 [SearchPath1]
 Path=..\Altium Base Structure\Libraries\*.*
 IncludeSubFolders=1
@@ -641,6 +727,11 @@ OutputDocumentPath9=
 OutputVariantName9=[No Variations]
 OutputDefault9=0
 PageOptions9=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=Letter|PaperIndex=1
+OutputType10=BOM_ReportManufacturing
+OutputName10=Manufacturing Data
+OutputDocumentPath10=
+OutputVariantName10=[No Variations]
+OutputDefault10=0
 
 [OutputGroup7]
 Name=Other Outputs
@@ -763,6 +854,36 @@ OutputName12=Web Review Data
 OutputDocumentPath12=
 OutputVariantName12=
 OutputDefault12=0
+OutputType13=Ansoft Neutral
+OutputName13=Ansoft Neutral (AutoPCB)
+OutputDocumentPath13=
+OutputVariantName13=
+OutputDefault13=0
+OutputType14=HyperLynx
+OutputName14=HyperLynx (AutoPCB)
+OutputDocumentPath14=
+OutputVariantName14=
+OutputDefault14=0
+OutputType15=MathWorks
+OutputName15=MathWorks (AutoPCB)
+OutputDocumentPath15=
+OutputVariantName15=
+OutputDefault15=0
+OutputType16=Orcad v7 Capture Design
+OutputName16=Orcad v7 Capture Design (AutoSCH)
+OutputDocumentPath16=
+OutputVariantName16=
+OutputDefault16=0
+OutputType17=P-CAD ASCII
+OutputName17=P-CAD ASCII (AutoPCB)
+OutputDocumentPath17=
+OutputVariantName17=
+OutputDefault17=0
+OutputType18=P-CAD V16 Schematic Design
+OutputName18=P-CAD V16 Schematic Design (AutoSCH)
+OutputDocumentPath18=
+OutputVariantName18=
+OutputDefault18=0
 
 [OutputGroup10]
 Name=PostProcess Outputs
@@ -935,6 +1056,8 @@ Type156=1
 Type157=1
 Type158=1
 Type159=1
+Type160=1
+Type161=1
 
 [Difference Levels]
 Type1=1
@@ -1024,6 +1147,7 @@ Type84=1
 Type85=1
 Type86=1
 Type87=1
+Type88=1
 
 [Electrical Rules Check]
 Type1=1
@@ -1189,6 +1313,8 @@ Type160=0
 Type161=0
 Type162=1
 Type163=1
+Type164=1
+Type165=2
 
 [ERC Connection Matrix]
 L1=NNNNNNNNNNNWNNNWW
